@@ -2,11 +2,11 @@
   "welcome": "Welcome",
   "heroLead": "We build",
   "heroWords": [
+    "platforms",
+    "software",
     "websites",
     "apps",
-    "software",
     "extensions",
-    "platforms",
     "dashboards",
     "prototypes"
   ],
